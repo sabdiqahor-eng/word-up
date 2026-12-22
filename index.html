@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Word Up</title>
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="claude:search" content="Word Up — ingliz tili so'zlarini oraliq takror bilan yodlash ilovasi: 3998 so'z, 200 noto'g'ri fel va 23 ta kitob (IELTS Speaking kitobi ham bor). So'zlar 9 pog'onali 3D zina bo'ylab ko'tariladi; mashqlar, 3D kartalar, o'yinlar, lug'at va kitob o'qish bor. Samarqand koshinlari uslubidagi lojuvard va firuza dizayn, doska va oq qog'oz dizaynlari ham bor. Flashcards, SRS, Leitner box.">
 <meta name="theme-color" content="#131C4A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -62,7 +65,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
   background:radial-gradient(40% 45% at 78% 38%,color-mix(in srgb,var(--oltin) 16%,transparent),transparent 70%),radial-gradient(38% 40% at 62% 70%,color-mix(in srgb,var(--firuza) 14%,transparent),transparent 70%)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:max(14px,env(safe-area-inset-top));padding-bottom:6px}
 .mark{display:inline-flex;align-items:center;gap:10px;font:700 17px/1 var(--disp);color:var(--ink);text-decoration:none;letter-spacing:-.01em}
-.mark svg{width:26px;height:26px;flex:none}
+.mark img{width:46px;height:auto;flex:none}
 .skin{display:inline-flex;gap:2px;align-items:center;background:var(--soft);border-radius:999px;padding:3px}.skin span{display:none}
 .skin button{min-height:36px;padding:0 15px;font-size:14px;border-radius:999px;background:transparent}
 .skin button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 2px #0002,0 6px 16px -10px #0006}
@@ -241,7 +244,7 @@ body.locked>:not(#gate){display:none!important}
 #gate{position:fixed;inset:0;z-index:300;overflow:auto;display:flex;align-items:center;justify-content:center;padding:20px 16px;background:var(--bg)}
 .gbox{width:100%;max-width:420px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(22px,5vw,34px);box-shadow:var(--shadow)}
 .gmark{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:800;letter-spacing:-.02em}
-.gmark svg{width:30px;height:30px;flex:none}
+.gmark img{width:58px;height:auto;flex:none}
 .gsub{color:var(--mut);font-size:15px;line-height:1.5;margin:8px 0 18px}
 .gtabs{width:100%;margin-bottom:18px}.gtabs button{flex:1}
 .gform label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:14px 0 0}
@@ -328,7 +331,7 @@ window.SZ_CFG={
 <body>
 <div id="gate" hidden>
   <div class="gbox">
-    <div class="gmark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l3.8 9.2L29 15l-9.2 3.8L16 28l-3.8-9.2L3 15l9.2-3.8z" fill="#E2A93B"/><path d="M16 9l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#1F3A93"/></svg>Word Up</div>
+    <div class="gmark"><img src="logo.png" width="256" height="207" alt="">Word Up</div>
     <p class="gsub">Ingliz tili so'zlarini yodlash. Davom etish uchun hisobingizga kiring.</p>
     <div class="seg gtabs"><button data-g="in" class="on">Kirish</button><button data-g="up">Ro'yxatdan o'tish</button></div>
     <form id="gIn" class="gform" novalidate>
@@ -356,7 +359,7 @@ window.SZ_CFG={
 </div>
 <header class="hero" id="top">
   <div class="top wrap">
-    <a class="mark" href="#top" aria-label="Word Up"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l3.8 9.2L29 15l-9.2 3.8L16 28l-3.8-9.2L3 15l9.2-3.8z" fill="#E2A93B"/><path d="M16 9l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#1F3A93"/></svg>Word Up</a>
+    <a class="mark" href="#top" aria-label="Word Up"><img src="logo.png" width="256" height="207" alt="">Word Up</a>
     <div class="hr"><div id="who" hidden></div><div class="skin" role="group" aria-label="Dizayn"><span>Dizayn:</span><button data-k="zina">Koshin</button><button data-k="doska">Doska</button></div></div>
   </div>
   <div class="heroGrid wrap">
