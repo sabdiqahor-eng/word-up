@@ -320,8 +320,8 @@ body.locked>:not(#gate){display:none!important}
 <script>
 /* Word Up — Supabase server sozlamalari */
 window.SZ_CFG={
-  url:"https://nccjmfiuxbtodstakxwv.supabase.co",
-  key:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5jY2ptZml1eGJ0b2RzdGFreHd2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2NzA4MzMsImV4cCI6MjExMzI0NjgzM30.yZ3zlPmbIFb4fEKHizkOKmMYP-FGCLzBhW7woO1hnok"
+  url:"https://jahfhiuxypvvxymthhrf.supabase.co",
+  key:"sb_publishable_WRfu7aS2BeCaLp7mbMBOhg_srjelCoe"
 };
 </script>
 </head>
@@ -346,7 +346,7 @@ window.SZ_CFG={
       <label for="uPw">Parol</label>
       <input class="in" id="uPw" type="password" autocomplete="new-password" placeholder="Kamida 6 ta belgi">
       <label for="uCd">Taklif kodi</label>
-      <input class="in" id="uCd" placeholder="STM-XXXXX" autocapitalize="characters" spellcheck="false">
+      <input class="in" id="uCd" placeholder="WUP-XXXXX" autocapitalize="characters" spellcheck="false">
       <p class="hint">Kodni o'qituvchingizdan olasiz.</p>
       <button class="btn pri" type="submit">Ro'yxatdan o'tish</button>
     </form>
@@ -421,7 +421,7 @@ window.SZ_CFG={
       <div class="row"><button id="vcTest">🔊 Sinab ko'rish</button><span class="hint" id="vcMsg"></span></div>
       <p class="sub" style="margin-top:10px">Talaffuz britancha (en-GB). Telefonda ovoz chiqmasa, «Claude ovozi»ni tanlang. Birinchi marta ekranning burchagida ovoz tugmasi chiqsa, uni bir marta yoqing.</p></div>
     <div><label>Qanday ishlaydi</label><p class="sub">Yangi so'z bugunning o'zida 5 bosqichdan o'tadi: tanishuv → tarjimani tanlash → gapdagi bo'sh joy → eshitib tanlash → harflardan yig'ish → xotiradan yozish. Bosqichlar orasida boshqa so'zlar aralashadi. Har bir so'z 9 ta qutidan o'tadi. To'g'ri javob — keyingi quti va uzoqroq tanaffus: bugun → 1 → 2 → 4 → 8 → 16 → 35 → 70 → 140 kun. Xato — so'z boshiga qaytadi va shu kunning o'zida yana so'raladi. 6-qutiga yetgan so'z (35 kundan keyin ham esda qolgan) «yodlangan» hisoblanadi. Shu tarzda 3 oydan keyin ham so'zlar esingizda turadi.</p></div>
-    <div><label>Natijalarni saqlash</label><p class="sub">Natijalar Claude akkauntingizga avtomatik saqlanadi: telefon yoki kompyuterda Claude'ga kirib ochsangiz, bir xil natijani ko'rasiz. Ularni faqat siz ko'rasiz. Qo'shimcha zaxira kerak bo'lsa, kodni nusxalab qo'ying.</p>
+    <div><label>Natijalarni saqlash</label><p class="sub">Natijalar hisobingizga avtomatik saqlanadi: telefon yoki kompyuterda o'z raqamingiz bilan kirsangiz, bir xil natijani ko'rasiz. Ularni siz va o'qituvchingiz ko'radi. Qo'shimcha zaxira kerak bo'lsa, kodni nusxalab qo'ying.</p>
       <textarea id="bk" aria-label="Zaxira kodi"></textarea>
       <div class="row"><button id="bkCopy">Kodni nusxalash</button><button id="bkLoad">Tiklash</button><span class="hint" id="bkMsg"></span></div></div>
     <div><button id="reset">Hamma natijani o'chirish</button> <span class="hint" id="rsMsg"></span></div>
@@ -1221,7 +1221,7 @@ async function admin(){
   const g=$('#cdGen');if(g)g.onclick=async()=>{
     g.disabled=true;g.textContent='Yaratilmoqda…';
     const n=Math.max(1,Math.min(50,+$('#cdN').value||5)),AB='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',rows=[];
-    for(let i=0;i<n;i++){let c='STM-';for(let k=0;k<5;k++)c+=AB[Math.floor(Math.random()*AB.length)];rows.push({code:c})}
+    for(let i=0;i<n;i++){let c='WUP-';for(let k=0;k<5;k++)c+=AB[Math.floor(Math.random()*AB.length)];rows.push({code:c})}
     const r=await api('/rest/v1/codes',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify(rows)});
     if(!r.ok){g.disabled=false;g.textContent='Kod yaratish';alert('Kod yaratilmadi.');return}
     admin();
