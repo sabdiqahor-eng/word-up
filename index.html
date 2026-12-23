@@ -721,7 +721,7 @@ function ask(T,head){
   else if(m==='mcU'){const o=opts(it,'uz');mc(b,T,head,`<div class="big">${esc(it.t)}</div>`,o,x=>x.w,it)}
   else if(m==='listen'){const o=opts(it,'uz');mc(b,T,head,`<button class="pri" id="sp">🔊 Yana eshitish</button>`,o,x=>x.w,it);$('#sp').onclick=()=>speak(it.w);speak(it.w)}
   else if(m==='gap'){const g=gapOf(it),o=opts(it,'uz');mc(b,T,head,`<div class="ex" style="font-size:20px">${esc(g.txt)}</div>`,o,x=>x.w,it)}
-  else if(m==='gapW'){const g=gapOf(it);typed(b,T,head,`<div class="ex" style="font-size:20px">${esc(g.txt)}</div><p class="sub"><small>${esc(it.t)}</small></p>`,['so\'z'],a=>okW(a[0])||a[0]===norm(g.form))}
+  else if(m==='gapW'){const g=gapOf(it);typed(b,T,head,`<div class="ex" style="font-size:20px">${esc(g.txt)}<i>${esc(it.et)}</i></div><p class="sub"><small>${esc(it.t)}</small></p>`,['so\'z'],a=>okW(a[0])||a[0]===norm(g.form))}
   else if(m==='write')typed(b,T,head,`<div class="big">${esc(it.t)}</div><p class="sub"><small>${esc(it.p)} · ${esc(it.w[0])}… (${it.w.length} harf)</small></p>`,['inglizcha'],a=>okW(a[0]))
   else if(m==='listenT'){typed(b,T,head,`<button class="pri" id="sp">🔊 Yana eshitish</button>`,['eshitganingizni yozing'],a=>okW(a[0]));$('#sp').onclick=()=>speak(it.w);speak(it.w)}
   else if(m==='build'){
